@@ -1,0 +1,11 @@
+{
+  "title": "Assessment",
+  "description": "Explore NMP’s engineering, technology, and consulting services through an immersive, searchable website with polished themes and responsive navigation.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
